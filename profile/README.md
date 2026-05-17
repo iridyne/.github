@@ -1,6 +1,7 @@
 ## Hi there 👋
 
-# Iridyne
+<img width="1536" height="1024" alt="ChatGPT Image 2026年5月18日 00_58_25" src="https://github.com/user-attachments/assets/99139b76-51ad-47c9-9ade-b0f8fc09e0ea" />
+
 
 **Multimodal AI Research & Quantitative Engineering**
 
