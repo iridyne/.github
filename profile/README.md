@@ -1,40 +1,24 @@
 # Iridyne
 
-Independent engineering workspace focused on post-ChatGPT human-agent systems and local-first AI software.
+Independent research and open-source workspace maintained by [**@iridite**](https://github.com/iridite), focused on longitudinal human–agent collaboration, tacit preference & voice modeling, and statistical evaluation for coding agents.
 
-Code generation is no longer the main bottleneck. The work here focuses on meta-level human-agent collaboration, deterministic execution boundaries around stochastic models, and statistical verification that separates real workflow gains from autocorrelated noise.
-
-## Flagship Systems
+## Active Research & Prototypes
 
 ### [akribeia](https://github.com/iridyne/akribeia)
 
-A research prototype studying meta-level human-agent interaction. Akribeia implements a mixed-initiative co-evolution loop where the human owns goals, constraints, and merge decisions, while the agent inspects raw execution traces to propose workflow updates.
+An empirical trace study, public falsification ledger (`51` claims, `8` refuted industry assumptions `F-001`–`F-008`), and minimal zero-dependency Python 3.12+ reference prototype grounded in `1,104` real coding and research sessions (`131,687` tool calls, `24.58B` input tokens).
 
-To keep those experiments grounded in real runtime behavior, the repository ships a zero-dependency Python 3.12 verification stack:
+- **Empirical departure from one-shot benchmarks:** Blind `20`-session human calibration ($\kappa = 0.30$) showed `60%` of mid-stream `Esc` interrupts append new context rather than repair errors; wire-payload forensics showed global MCP mounts add `+61.8%` Turn-1 overhead while subtractive pruning + line-verified `ACI` edits cut daily file-edit failures from `7.21%` to `0.81%` (`-57.1%` tokens/completed session).
+- **Four falsifiable architectural proposals (`Proposals I–IV`):** Comprehension-preserving autonomy contracts (pre-flight boundary freeze + one-page verdict / anchored evidence split), typed streaming-intent channels (*in-flight append* vs. *corrective halt*), paired prompt-vs-schema leverage crossover tests, and mandatory `20`-session trial-and-retirement windows guarded by randomized alternating paired permutation tests (`41.6% → 5.6%` false-positive control).
 
-- Read-only trace adapters for OMP, Claude Code, and Codex logs, backing a published `1,077`-session cross-runtime empirical study.
-- Cross-provider wire-payload gates (Anthropic and OpenAI) covering rule delivery, `requires_witness` anti-vacuous checks (`INC-0006`), Prompt Cache SHA-256 prefix drift, and MCP tool-schema context budgets.
-- N-of-1 randomized alternating experimental designs and permutation tests that reduce AR(1) serial-dependence false positives from `41.6%` to `5.6%` in simulation, paired with a versioned falsification register (`F-001` to `F-006`).
+### [replica](https://github.com/iridyne/replica)
 
-### [aletheia](https://github.com/iridyne/aletheia)
+Agent-native personal voice modeling and post-write verification toolkit (`Python 3.12+` standard library + native Claude Code `PostToolUse` hook).
 
-A local-first AI-native trading research system (current declared scope: crypto spot and perpetuals on Bitget Demo; live trading is out of scope).
+- **Tacit voice extraction across three layers:** Models punctuation/sentence rhythm (`L1`), clause/discourse structure (`L2/L3`), and personal word-frequency log-odds (`L5`) across medium-weighted user corpora (past emails, notes, and downweighted voice transcripts), while learning tacit preferences from minimal human edit diffs.
+- **Uncontaminated evaluation & Next-Gen normative track (`v0.5` roadmap):** Verified in CI against a `20%` personal holdout and `55` pre-2022 human open-source engineering docs (`0/24` false alarms on human prose); currently expanding from personal voice fidelity (*Is-It-Me*) into contrastive normative quality induction (*Is-It-Good*).
 
-Aletheia separates model judgment from financial state changes. The model proposes directional hypotheses, while deterministic code compiles immutable entry plans, runs risk checks, and routes exchange mutations through a single Execution Gateway. Accounting reconciles strictly on verified exchange fills, restarts pause AI execution until open state is audited, and offline evaluation tracks counterfactual outcomes with rollback-gated learning.
+## Companion Utilities
 
-## Active Private Research
-
-`replica` (private) studies evidence-first personal voice distillation, bilingual stylometric profiling, and deterministic structural anti-slop gating for human-agent writing workflows.
-
-## Other Public Tools
-
-- [cinnabar](https://github.com/iridyne/cinnabar) is an offline streaming speech input tool for Linux written in Rust on top of Sherpa-ONNX and Paraformer.
-- [traindeck](https://github.com/iridyne/traindeck) is a terminal dashboard built with Python and Rich for monitoring long-running ML training runs.
-
-## Working Rules
-
-Deterministic checks run before model-graded scores. Payload contracts, explicit runtime boundaries, and fail-closed startup checks have to pass before any LLM judge enters the loop.
-
-Every workflow or scaffold edit is treated as an experiment with a falsifier. Single-developer coding sessions are autocorrelated time series, so naive before/after averages mislead; refuted hypotheses stay in the repository ledger instead of getting deleted.
-
-Verification tools stay small and runnable with zero external dependencies. A gate that requires a heavy environment setup just to inspect a request payload or a local JSONL log rarely gets run in practice.
+- [cinnabar](https://github.com/iridyne/cinnabar) — Offline streaming speech input tool for Linux (`Rust`, Sherpa-ONNX / Paraformer).
+- [traindeck](https://github.com/iridyne/traindeck) — Terminal dashboard for monitoring long-running ML training runs (`Python`, Rich).
