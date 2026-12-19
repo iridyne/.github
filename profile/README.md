@@ -1,24 +1,33 @@
 # Iridyne
 
-Independent research and open-source workspace maintained by [**@iridite**](https://github.com/iridite), focused on longitudinal human–agent collaboration, tacit preference & voice modeling, and statistical evaluation for coding agents.
+An independent applied-AI lab in Shanghai, maintained by [@iridite](https://github.com/iridite) (Yixian HU). We study how coding agents behave in real sessions and ship the checks as small open-source tools.
 
-## Active Research & Prototypes
+## Research
 
 ### [akribeia](https://github.com/iridyne/akribeia)
 
-An empirical trace study, public falsification ledger (`51` claims, `8` refuted industry assumptions `F-001`–`F-008`), and minimal zero-dependency Python 3.12+ reference prototype grounded in `1,104` real coding and research sessions (`131,687` tool calls, `24.58B` input tokens).
+An empirical study of `1,104` recorded coding and research sessions (`131,687` tool calls, `24.58B` prompt tokens), with a public falsification register and a minimal reference prototype.
 
-- **Empirical departure from one-shot benchmarks:** Blind `20`-session human calibration ($\kappa = 0.30$) showed `60%` of mid-stream `Esc` interrupts append new context rather than repair errors; wire-payload forensics showed global MCP mounts add `+61.8%` Turn-1 overhead while subtractive pruning + line-verified `ACI` edits cut daily file-edit failures from `7.21%` to `0.81%` (`-57.1%` tokens/completed session).
-- **Four falsifiable architectural proposals (`Proposals I–IV`):** Comprehension-preserving autonomy contracts (pre-flight boundary freeze + one-page verdict / anchored evidence split), typed streaming-intent channels (*in-flight append* vs. *corrective halt*), paired prompt-vs-schema leverage crossover tests, and mandatory `20`-session trial-and-retirement windows guarded by randomized alternating paired permutation tests (`41.6% → 5.6%` false-positive control).
+- In a blind 20-session calibration (κ = 0.30), `60%` of non-lexical `Esc` interrupts were people adding context mid-stream, not correcting an error.
+- Mounting 171 MCP tools globally made the first request `61.8%` larger. Pruning scaffolding and switching to line-verified edits cut `edit` failures from `7.21%` to `0.81%`.
+- Naive before/after comparisons on one developer's work gave false positives `41.6%` of the time; a paired permutation test brought that to `5.6%`.
+
+### [hodos](https://github.com/iridyne/hodos)
+
+An evidence-gated discovery loop for multimodal research: checks against validation erosion and a single-reveal confirmation step.
+
+## Tools
 
 ### [replica](https://github.com/iridyne/replica)
 
-Agent-native personal voice modeling and post-write verification toolkit (`Python 3.12+` standard library + native Claude Code `PostToolUse` hook).
+Checks outbound writing against your own voice and a deterministic AI-slop rule set. Python standard library only; runs as a CLI, a Claude Code plugin, or an Agent Skill.
 
-- **Tacit voice extraction across three layers:** Models punctuation/sentence rhythm (`L1`), clause/discourse structure (`L2/L3`), and personal word-frequency log-odds (`L5`) across medium-weighted user corpora (past emails, notes, and downweighted voice transcripts), while learning tacit preferences from minimal human edit diffs.
-- **Uncontaminated evaluation & Next-Gen normative track (`v0.5` roadmap):** Verified in CI against a `20%` personal holdout and `55` pre-2022 human open-source engineering docs (`0/24` false alarms on human prose); currently expanding from personal voice fidelity (*Is-It-Me*) into contrastive normative quality induction (*Is-It-Good*).
+- Benchmark v0.2.0: `0/24` structural false positives on human texts (9 from public repositories committed before 2022), `25/25` known slop samples caught, `6/6` edit pairs kept their facts.
 
-## Companion Utilities
+### Smaller utilities
 
-- [cinnabar](https://github.com/iridyne/cinnabar) — Offline streaming speech input tool for Linux (`Rust`, Sherpa-ONNX / Paraformer).
-- [traindeck](https://github.com/iridyne/traindeck) — Terminal dashboard for monitoring long-running ML training runs (`Python`, Rich).
+- [flomo-mcp](https://github.com/iridyne/flomo-mcp): local stdio MCP server for flomo notes, 22 tools, offline fallback (TypeScript).
+- [cinnabar](https://github.com/iridyne/cinnabar): offline streaming speech input for Linux (Rust, Sherpa-ONNX / Paraformer).
+- [traindeck](https://github.com/iridyne/traindeck): terminal dashboard for long ML training runs (Python, Rich).
+
+Contact: iridite@foxmail.com · [iridite.github.io](https://iridite.github.io)
